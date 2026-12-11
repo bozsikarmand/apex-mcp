@@ -92,7 +92,7 @@ apex_mcp/
 └── tools/          17 eszközmodul
 tests/              pytest-tesztek (unit és integrációs)
 demos/              az eredeti projekt demóalkalmazásainak építőszkriptjei (100, 200–209)
-docs/               kliensenkénti telepítési útmutatók
+docs/               kliensenkénti telepítési útmutatók (angolul és magyarul)
 audit/              a fork biztonsági auditja
 ```
 
@@ -125,7 +125,7 @@ A beállítások környezeti változókból jönnek, amelyeket általában a kli
 | `APEX_MCP_AUDIT_DIR` | auditnapló könyvtára (alapértelmezés: `~/.apex_mcp`) |
 | `MCP_TRANSPORT`, `MCP_HOST`, `MCP_PORT`, `MCP_PATH` | transzportbeállítások; a CLI-kapcsolók elsőbbséget élveznek |
 
-Kliensútmutatók: [Claude](docs/setup-claude.md) · [GPT](docs/setup-gpt.md) · [Gemini](docs/setup-gemini.md) · [Cursor](docs/setup-cursor.md) · [VS Code](docs/setup-vscode.md) · [ZAI](docs/setup-zai.md). Mintakonfigurációk a `.cursor/`, `.gemini/` és `.vscode/` mappában találhatók.
+Kliensútmutatók: [Claude](docs/setup-claude.hu.md) · [GPT](docs/setup-gpt.hu.md) · [Gemini](docs/setup-gemini.hu.md) · [Cursor](docs/setup-cursor.hu.md) · [VS Code](docs/setup-vscode.hu.md) · [ZAI](docs/setup-zai.hu.md). Mintakonfigurációk a `.cursor/`, `.gemini/` és `.vscode/` mappában találhatók.
 
 ## Futtatás
 

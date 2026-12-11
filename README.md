@@ -92,7 +92,7 @@ apex_mcp/
 └── tools/          17 tool modules
 tests/              pytest suite (unit and integration)
 demos/              build scripts for upstream demo apps (100, 200–209)
-docs/               per-client setup guides
+docs/               per-client setup guides (English and Hungarian)
 audit/              security audit of this fork
 ```
 
