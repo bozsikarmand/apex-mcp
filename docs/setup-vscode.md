@@ -1,3 +1,5 @@
+**English** · [Magyar](setup-vscode.hu.md)
+
 # apex-mcp — Setup for VS Code / GitHub Copilot
 
 > VS Code added MCP support (GA) in July 2025 via the GitHub Copilot extension.

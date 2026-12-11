@@ -1,3 +1,5 @@
+**English** · [Magyar](setup-gemini.hu.md)
+
 # apex-mcp — Setup for Google Gemini
 
 > Gemini CLI and Google ADK both support MCP servers.

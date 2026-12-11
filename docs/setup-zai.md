@@ -1,3 +1,5 @@
+**English** · [Magyar](setup-zai.hu.md)
+
 # apex-mcp — Setup with ZAI (Z.AI Vision)
 
 > ZAI is a visual AI tool that complements apex-mcp.

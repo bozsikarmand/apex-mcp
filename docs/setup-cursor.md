@@ -1,3 +1,5 @@
+**English** · [Magyar](setup-cursor.hu.md)
+
 # apex-mcp — Setup for Cursor IDE
 
 > Cursor supports MCP natively since version 0.43.

@@ -1,3 +1,5 @@
+**English** · [Magyar](setup-gpt.hu.md)
+
 # apex-mcp — Setup for GPT / OpenAI
 
 > OpenAI's tooling supports MCP via **Streamable HTTP** transport.

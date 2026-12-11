@@ -1,3 +1,5 @@
+**English** · [Magyar](setup-claude.hu.md)
+
 # apex-mcp — Setup for Claude (Code & Desktop)
 
 > Claude Code and Claude Desktop support MCP natively via stdio.
