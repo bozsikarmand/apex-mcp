@@ -118,7 +118,7 @@ Or for permanent installation:
 npm install -g zai-mcp-server
 ```
 
-Check the [ZAI documentation](https://zai.ai/docs) for the latest setup instructions.
+Check the [ZAI documentation](https://docs.z.ai) for the latest setup instructions.
 
 ---
 

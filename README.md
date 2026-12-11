@@ -5,7 +5,7 @@
 [![Python](https://img.shields.io/badge/Python-3.11%2B-blue)](https://python.org)
 [![FastMCP](https://img.shields.io/badge/FastMCP-3.x-green)](https://github.com/jlowin/fastmcp)
 [![Oracle APEX](https://img.shields.io/badge/Oracle_APEX-24.2-red)](https://apex.oracle.com)
-[![Version](https://img.shields.io/badge/version-0.4.0-orange)]()
+[![Version](https://img.shields.io/badge/version-0.4.0-orange)](pyproject.toml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow)](LICENSE)
 
 apex-mcp is a [Model Context Protocol (MCP)](https://modelcontextprotocol.io) server that lets an AI client build, inspect and modify **Oracle APEX 24.2** applications. It registers **120 tools**, 6 resources and 5 prompts. It works with any MCP client; setup guides exist for Claude, GPT (OpenAI Agents SDK), Gemini CLI, Cursor and VS Code.

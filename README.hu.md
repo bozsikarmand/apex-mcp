@@ -5,7 +5,7 @@
 [![Python](https://img.shields.io/badge/Python-3.11%2B-blue)](https://python.org)
 [![FastMCP](https://img.shields.io/badge/FastMCP-3.x-green)](https://github.com/jlowin/fastmcp)
 [![Oracle APEX](https://img.shields.io/badge/Oracle_APEX-24.2-red)](https://apex.oracle.com)
-[![Version](https://img.shields.io/badge/version-0.4.0-orange)]()
+[![Version](https://img.shields.io/badge/version-0.4.0-orange)](pyproject.toml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow)](LICENSE)
 
 Az apex-mcp egy [Model Context Protocol (MCP)](https://modelcontextprotocol.io) szerver, amelyen keresztül egy MI-kliens **Oracle APEX 24.2** alkalmazásokat hozhat létre, vizsgálhat és módosíthat. **120 eszközt**, 6 erőforrást és 5 promptot regisztrál. Bármely MCP-klienssel működik; telepítési útmutató a Claude-hoz, a GPT-hez (OpenAI Agents SDK), a Gemini CLI-hez, a Cursorhoz és a VS Code-hoz készült.

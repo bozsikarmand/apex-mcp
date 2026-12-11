@@ -118,7 +118,7 @@ Vagy tartós telepítéshez:
 npm install -g zai-mcp-server
 ```
 
-A legfrissebb telepítési útmutató a [ZAI dokumentációjában](https://zai.ai/docs) található.
+A legfrissebb telepítési útmutató a [ZAI dokumentációjában](https://docs.z.ai) található.
 
 ---
 
